@@ -1,0 +1,159 @@
+/* commu_style.css */
+
+/* --- 기본 & 폰트 설정 --- */
+body {
+  font-family: "Noto Sans KR", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f0f2f5;
+  color: #333;
+}
+
+/* --- 헤더 (main_style.css와 동일) --- */
+.header {
+  width: 100%;
+  height: 60px;
+  background-color: #ff7f50;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 50px;
+  box-sizing: border-box;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.logo {
+  color: white;
+  font-size: 24px;
+  font-weight: 700;
+}
+.nav-links {
+  display: flex;
+}
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 700;
+  margin-left: 30px;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+.nav-links a.active {
+  background-color: #ffb4a2;
+}
+
+/* --- 글쓰기 컨테이너 --- */
+.write-container {
+  width: 100%;
+  max-width: 900px; /* 메인 콘텐츠 영역과 너비 맞춤 */
+  margin: 30px auto;
+  padding: 20px 30px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  box-sizing: border-box;
+}
+
+/* --- 페이지 타이틀 (main_style.css .board-header 재사용) --- */
+.board-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 15px;
+}
+.board-header h2 {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* --- 폼 스타일 --- */
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group .text-title,
+.input-group .text-content {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font-size: 16px;
+  font-family: "Noto Sans KR", sans-serif;
+}
+
+.input-group .text-content {
+  resize: vertical; /* 세로 크기만 조절 가능 */
+}
+
+/* --- 키워드 선택 --- */
+.keyword-select {
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+.keyword-select p {
+  font-size: 14px;
+  font-weight: 700;
+  color: #555;
+  margin-bottom: 10px;
+}
+.keyword-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+/* main_style.css의 .keyword-btn 재사용 */
+.keyword-btn {
+  background-color: #f0f0f0;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  color: #777;
+}
+.keyword-btn.active {
+  background-color: #777;
+  color: white;
+  border-color: #777;
+}
+
+/* --- 폼 버튼 --- */
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 30px;
+}
+
+.form-actions button {
+  border: none;
+  border-radius: 20px;
+  padding: 10px 24px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.cancel-btn {
+  background-color: #f0f0f0;
+  color: #777;
+}
+.cancel-btn:hover {
+  background-color: #e0e0e0;
+}
+
+.submit-btn {
+  background-color: #ff7f50;
+  color: white;
+}
+.submit-btn:hover {
+  background-color: #e66a3d;
+}

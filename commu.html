@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>게시물 작성하기</title>
+    <link rel="stylesheet" href="commu_style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <img src="./Frame 134.png" alt="" />
+      <div class="nav-links">
+        <a href="main.html">익명 소통</a>
+        <a href="teacher.html">질문 작성</a>
+        <a href="find.html" class="active">친구 찾기</a>
+      </div>
+    </header>
+
+    <div class="write-container">
+      <div class="board-header">
+        <h2>게시물 작성하기</h2>
+      </div>
+
+      <form id="post-form">
+        <div class="input-group">
+          <input
+            type="text"
+            placeholder="글 제목"
+            class="text-title"
+            required
+          />
+        </div>
+        <div class="input-group">
+          <textarea
+            placeholder="글 내용"
+            class="text-content"
+            rows="15"
+            required
+          ></textarea>
+        </div>
+
+        <div class="keyword-select">
+          <p>키워드를 선택해주세요 (관심사)</p>
+          <div class="keyword-options">
+            <button type="button" class="keyword-btn">운동</button>
+            <button type="button" class="keyword-btn">음악</button>
+            <button type="button" class="keyword-btn">악기</button>
+            <button type="button" class="keyword-btn">요리</button>
+            <button type="button" class="keyword-btn">드라마</button>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button
+            type="button"
+            class="cancel-btn"
+            onclick="window.history.back()"
+          >
+            취소
+          </button>
+          <button type="submit" class="submit-btn">등록하기</button>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>

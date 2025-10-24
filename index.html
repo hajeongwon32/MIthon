@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>학교 소통 플랫폼 - 로그인/선택</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="header">
+      <img src="./Frame 134.png" alt="" />
+    </div>
+
+    <div class="container">
+      <div class="brand-section">
+        <div class="brand-text">우리끼리</div>
+        <h1>“우리 더 각별해지자”</h1>
+        <p>자유로운 소통을 위한 학급 소통 플랫폼</p>
+      </div>
+
+      <div class="form-section">
+        <form id="school-form">
+          <div class="input-group search-group">
+            <input
+              type="text"
+              id="school-name"
+              placeholder="학교명 입력 (예: 미림마이스터고)"
+              required
+            />
+            <button type="button" class="search-btn">🔍</button>
+          </div>
+          <div class="input-group">
+            <select id="grade" required>
+              <option value="" disabled selected id="test">학년</option>
+              <option value="1">1학년</option>
+              <option value="2">2학년</option>
+              <option value="3">3학년</option>
+            </select>
+          </div>
+          <div class="input-group">
+            <input type="number" id="class-number" placeholder="반" required />
+          </div>
+          <div class="input-group">
+            <input
+              type="number"
+              id="student-number"
+              placeholder="번호"
+              required
+            />
+          </div>
+          <div class="input-group">
+            <input type="text" id="user-name" placeholder="이름" required />
+          </div>
+
+          <button type="submit" class="start-btn">시작하기</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>메인 화면 - 익명 소통 플랫폼</title>
+    <link rel="stylesheet" href="main_style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="header">
+      <img src="./Frame 134.png" alt="" />
+      <div class="nav-links">
+        <a href="#" class="active">익명 소통</a>
+        <a href="teacher.html" class="active">질문 작성</a>
+        <a href="find.html" class="active">친구 찾기</a>
+      </div>
+    </div>
+
+    <div class="main-container">
+      <aside class="sidebar">
+        <div class="profile-card">
+          <div class="profile-header"></div>
+          <div class="profile-info">
+            <div class="name-text" id="profile-name"></div>
+            <div class="school-info" id="profile-school-info"></div>
+            <div class="status-message">
+              다 각별해지자! 내일 지구 폭파 할 사람?
+            </div>
+          </div>
+          <div class="keywords">
+            <span class="keyword">야구</span>
+            <span class="keyword">축구</span>
+            <span class="keyword">예능</span>
+          </div>
+          <button class="my-profile-btn">MY PROFILE</button>
+        </div>
+
+        <div class="class-list">
+          <h3>학급 인원</h3>
+          <ul>
+            <li class="active">1101 김미림</li>
+            <li>1102 김미림</li>
+            <li>1103 윤미림</li>
+            <li>1104 박미림</li>
+            <li>1105 송미림</li>
+            <li>1106 윤미림</li>
+            <li>1107 장미림</li>
+          </ul>
+        </div>
+      </aside>
+
+      <main class="content-area">
+        <h1 class="welcome-text" id="welcome-message"></h1>
+
+        <div class="board-header">
+          <h2>익명 게시판</h2>
+          <div class="sort-options">
+            <span class="sort-item active" style="color: black">최신순</span>
+            <a href="test.html">
+              <span class="sort-item">인기순</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="post-create-box">
+          <span>게시글 작성하기</span>
+          <span class="plus-icon">+</span>
+        </div>
+
+        <div class="post-list">
+          <div class="post-item">
+            <p class="post-time">3분 전 게시</p>
+            <h3 class="post-title">솔직히 우리반 너무 냄새 심하지 않음?</h3>
+            <p class="post-content">
+              아니 어떤 김미림이 자꾸 옷 제대로 안 말리고 입어놓는데 너무 냄새
+              심하다 솔직히.. ㅜ
+            </p>
+            <div class="post-actions">
+              <button class="action-btn thumb-up">👍 추천</button>
+              <button class="action-btn thumb-down">👎 비추천</button>
+            </div>
+          </div>
+          <div class="post-item highlighted">
+            <p class="post-time">3분 전 게시</p>
+            <h3 class="post-title">솔직히 우리반 너무 냄새 심하지 않음?</h3>
+            <p class="post-content">
+              아니 어떤 김미림이 자꾸 옷 제대로 안 말리고 입어놓는데 너무 냄새
+              심하다 솔직히.. ㅜ
+            </p>
+            <div class="post-actions">
+              <button class="action-btn thumb-up">👍 추천</button>
+              <button class="action-btn thumb-down">👎 비추천</button>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script src="main_script.js"></script>
+  </body>
+</html>

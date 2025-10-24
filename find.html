@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>친구 찾기</title>
+    <link rel="stylesheet" href="main_style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="header">
+      <img src="./Frame 134.png" alt="" />
+      <div class="nav-links">
+        <a href="main.html">익명 소통</a>
+        <a href="teacher.html">질문 작성</a>
+        <a href="find.html" class="active">친구 찾기</a>
+      </div>
+    </div>
+
+    <div class="main-container">
+      <aside class="sidebar">
+        <div class="profile-card">
+          <div class="profile-header"></div>
+          <div class="profile-info">
+            <div class="name-text" id="profile-name"></div>
+            <div class="school-info" id="profile-school-info"></div>
+            <div class="status-message">
+              다 각별해지자! 내일 지구 폭파 할 사람?
+            </div>
+          </div>
+          <div class="keywords">
+            <span class="keyword">야구</span>
+            <span class="keyword">축구</span>
+            <span class="keyword">예능</span>
+          </div>
+          <button class="my-profile-btn">MY PROFILE</button>
+        </div>
+
+        <div class="class-list">
+          <h3>학급 인원 <span class="student-count">16명</span></h3>
+          <ul>
+            <li class="active">1101 김미림</li>
+            <li>1102 김미림</li>
+            <li>1103 윤미림</li>
+            <li>1104 박미림</li>
+            <li>1105 송미림</li>
+            <li>1106 윤미림</li>
+            <li>1107 장미림</li>
+          </ul>
+        </div>
+      </aside>
+
+      <main class="content-area">
+        <h1 class="welcome-text" id="welcome-message"></h1>
+
+        <div class="board-header">
+          <h2>친구 찾기</h2>
+        </div>
+
+        <div class="keyword-filters">
+          <button class="keyword-btn active">운동</button>
+          <button class="keyword-btn active">음악</button>
+          <button class="keyword-btn">악기</button>
+          <button class="keyword-btn">요리</button>
+          <button class="keyword-btn active">드라마</button>
+          <button class="keyword-btn active">애니메이션</button>
+          <button class="keyword-btn">영화</button>
+          <button class="keyword-btn">게임</button>
+          <button class="keyword-btn active">메이크업</button>
+          <button class="keyword-btn active">그림</button>
+          <button class="keyword-btn">스포츠</button>
+          <button class="keyword-btn active">베이스</button>
+          <button class="search-friends-btn">찾기</button>
+        </div>
+
+        <h3 class="results-title">같은 관심사를 가진 친구들</h3>
+        <div class="friend-result-list">
+          <div class="friend-item">
+            <div class="friend-info">
+              <span class="friend-name">1104 박미림</span>
+              <span class="keyword small">음악</span>
+              <span class="keyword small">요리</span>
+              <span class="keyword small">게임</span>
+              <span class="keyword small active">애니메이션</span>
+            </div>
+            <p class="friend-post">
+              캐나다... Vancouver 진짜 좋은데... 같아본 사람???
+            </p>
+            <div class="friend-actions">
+              <button class="like-btn">
+                <i class="fa-regular fa-heart"></i> 12
+              </button>
+              <span class="post-time">10분 전</span>
+            </div>
+          </div>
+
+          <div class="friend-item">
+            <div class="friend-info">
+              <span class="friend-name">1105 송미림</span>
+              <span class="keyword small">운동</span>
+              <span class="keyword small">그림</span>
+              <span class="keyword small active">메이크업</span>
+              <span class="keyword small">스포츠</span>
+            </div>
+            <p class="friend-post">
+              맨날 혼자 뛰는데 너무 심심하다.. 나랑 같이 뛸 사람!!
+            </p>
+            <div class="friend-actions">
+              <button class="like-btn">
+                <i class="fa-regular fa-heart"></i> 3
+              </button>
+              <span class="post-time">10분 전</span>
+            </div>
+          </div>
+
+          <div class="friend-item">
+            <div class="friend-info">
+              <span class="friend-name">1107 황미림</span>
+              <span class="keyword small active">드라마</span>
+              <span class="keyword small">게임</span>
+            </div>
+            <p class="friend-post">
+              맨날 혼자 뛰는데 너무 심심하다.. 나랑 같이 뛸 사람!!
+            </p>
+            <div class="friend-actions">
+              <button class="like-btn">
+                <i class="fa-regular fa-heart"></i> 3
+              </button>
+              <span class="post-time">18분 전</span>
+            </div>
+          </div>
+        </div>
+
+        <button
+          class="write-post-btn"
+          onclick="window.location.href='commu.html'"
+        >
+          글 쓰기
+        </button>
+      </main>
+    </div>
+
+    <script src="main_script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>선생님께 이야기하기</title>
+    <link rel="stylesheet" href="main_style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="header">
+      <img src="./Frame 134.png" alt="" />
+      <div class="nav-links">
+        <a href="main.html">익명 소통</a>
+        <a href="teacher.html">질문 작성</a>
+        <a href="find.html" class="active">친구 찾기</a>
+      </div>
+    </div>
+
+    <div class="main-container">
+      <aside class="sidebar">
+        <div class="profile-card">
+          <div class="profile-header"></div>
+          <div class="profile-info">
+            <div class="name-text" id="profile-name"></div>
+            <div class="school-info" id="profile-school-info"></div>
+            <div class="status-message">
+              다 각별해지자! 내일 지구 폭파 할 사람?
+            </div>
+          </div>
+          <div class="keywords">
+            <span class="keyword">야구</span>
+            <span class="keyword">축구</span>
+            <span class="keyword">예능</span>
+          </div>
+          <button class="my-profile-btn">MY PROFILE</button>
+        </div>
+
+        <div class="class-list">
+          <h3>학급 인원 <span class="student-count">16명</span></h3>
+          <ul>
+            <li class="active">1101 김미림</li>
+            <li>1102 김미림</li>
+            <li>1103 윤미림</li>
+            <li>1104 박미림</li>
+            <li>1105 송미림</li>
+            <li>1106 윤미림</li>
+            <li>1107 장미림</li>
+          </ul>
+        </div>
+      </aside>
+
+      <main class="content-area">
+        <h1 class="welcome-text" id="welcome-message"></h1>
+
+        <div class="content-nav">
+          <button class="nav-btn">친구 찾기</button>
+          <button class="nav-btn active">선생님에게 이야기 하기</button>
+        </div>
+
+        <div class="board-header">
+          <h2>선생님에게 이야기 하기</h2>
+        </div>
+
+        <div class="post-create-box dark">
+          <span>질문 작성하기</span>
+          <span class="plus-icon">+</span>
+        </div>
+
+        <div class="qa-list">
+          <div class="qa-item">
+            <div class="post-question">
+              <p class="post-time">30분전</p>
+              <h3 class="post-title">학급 분위기 스며들기 힘들어요</h3>
+              <p class="post-content">
+                안녕하세요 선생님 제가 요즘 우리 반 학급 분위기에 적응을 못하고
+                있어요. 반 분위기는 정말 좋은데 저 혼자만 떨어지는 느낌이고
+                친구도 없어요..
+              </p>
+            </div>
+            <div class="post-replies">
+              <div class="reply-header">
+                <span>답글 2개</span>
+                <button class="options-btn">···</button>
+              </div>
+              <div class="reply-item">
+                <span class="reply-author">담임선생님</span>
+                <span class="post-time">25분전</span>
+                <p class="reply-content">
+                  ㅠㅠ 혹시 그렇게 느끼게 된 이유가 있을까~?
+                </p>
+              </div>
+              <div class="reply-input-line">
+                <input type="text" placeholder="댓글 추가..." />
+                <button class="send-btn">
+                  <i class="fa-solid fa-paper-plane"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="qa-item">
+            <div class="post-question">
+              <p class="post-time">2일전</p>
+              <h3 class="post-title">선생님 혹시 이번 수행평가있잖아요</h3>
+              <p class="post-content">
+                그게 언제까지였나요? 제가 기억하기로는 다음주까지 였던 것
+                같은데.. 기억이 안나요ㅠㅠ
+              </p>
+            </div>
+            <div class="post-replies">
+              <div class="reply-header">
+                <span>답글 2개</span>
+                <button class="options-btn">···</button>
+              </div>
+              <div class="reply-item">
+                <span class="reply-author">담임선생님</span>
+                <span class="post-time">1일전</span>
+                <p class="reply-content">
+                  ㅠㅠ 혹시 그렇게 느끼게 된 이유가 있을까~?
+                </p>
+              </div>
+              <div class="reply-input-line">
+                <input type="text" placeholder="댓글 추가..." />
+                <button class="send-btn">
+                  <i class="fa-solid fa-paper-plane"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script src="main_script.js"></script>
+  </body>
+</html>

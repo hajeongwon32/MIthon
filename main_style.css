@@ -1,0 +1,495 @@
+body {
+  font-family: "Noto Sans KR", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f0f2f5;
+  color: #333;
+}
+.header {
+  width: 100%;
+  height: 60px;
+  background-color: #ff7f50;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 50px;
+  box-sizing: border-box;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.logo {
+  color: white;
+  font-size: 24px;
+  font-weight: 700;
+}
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 700;
+  margin-left: 30px;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+.nav-links a:hover {
+  background-color: #ffb4a2;
+}
+
+.main-container {
+  display: flex;
+  width: 100%;
+  max-width: 1300px;
+  margin: 30px auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+/* Sidebar */
+.sidebar {
+  width: 280px;
+  margin-right: 30px;
+  flex-shrink: 0;
+}
+.profile-card {
+  background-color: #ff7f50;
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+.profile-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 3px solid white;
+  background-color: #f0f0f0;
+  margin-bottom: 10px;
+}
+.name-text {
+  font-size: 20px;
+  font-weight: 900;
+  margin-bottom: 5px;
+}
+.school-info {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+.status-message {
+  font-size: 12px;
+  background-color: rgba(255, 255, 255, 0.2);
+  padding: 5px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+.keywords span {
+  display: inline-block;
+  background-color: white;
+  color: #ff7f50;
+  font-size: 12px;
+  padding: 5px 10px;
+  border-radius: 15px;
+  margin: 0 5px 10px;
+  font-weight: 700;
+}
+.my-profile-btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #fff;
+  color: #ff7f50;
+  border: none;
+  border-radius: 5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.class-list {
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+}
+.class-list h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ff7f50;
+  border-left: 4px solid #ff7f50;
+  padding-left: 10px;
+  margin-bottom: 15px;
+}
+.class-list ul {
+  list-style: none;
+  padding: 0;
+}
+.class-list li {
+  font-size: 14px;
+  padding: 8px 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+/* .class-list li.active {
+  font-weight: 700;
+  background-color: #ffefe8;
+  color: #ff7f50;
+} */
+/* Content Area */
+.content-area {
+  flex-grow: 1;
+  min-width: 0;
+}
+.welcome-text {
+  font-size: 24px;
+  font-weight: 400;
+  margin-bottom: 30px;
+}
+.user-name {
+  font-weight: 700;
+} /* 환영 메시지의 이름 부분 */
+.board-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 10px;
+}
+.board-header h2 {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0;
+}
+.sort-options span {
+  /* text-decoration-line: none; */
+  font-size: 14px;
+  color: #999;
+  margin-left: 10px;
+  cursor: pointer;
+}
+.sort-options a {
+  text-decoration-line: none;
+}
+.sort-options span:hover {
+  color: #000000;
+}
+
+.post-create-box {
+  background-color: #404040;
+  padding: 15px 20px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 16px;
+  color: #ffffff;
+  cursor: pointer;
+  margin-bottom: 30px;
+}
+.post-create-box .plus-icon {
+  font-size: 24px;
+  font-weight: 700;
+}
+.post-item {
+  background-color: #f5f5f5;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  /* border: 1px solid white; */
+}
+
+.post-time {
+  font-size: 12px;
+  color: #999;
+  margin-bottom: 5px;
+}
+.post-title {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 5px 0;
+}
+.post-content {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 15px;
+}
+.post-actions {
+  display: flex;
+  gap: 10px;
+}
+.action-btn {
+  width: 100px;
+  background-color: #f0f0f0;
+  border: 1px solid #ddd;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+}
+.action-btn:hover {
+  background-color: #bababa;
+  color: white;
+  border: 1px solid #bababa;
+}
+/* ↓↓↓ 이 코드를 기존 main_style.css 파일 맨 아래에 추가하세요 ↓↓↓
+*/
+
+/* --- 학급 인원 수 (신규) --- */
+.class-list .student-count {
+  font-size: 14px;
+  font-weight: 400;
+  color: #ffefe8; /* 연한 주황색 */
+  margin-left: 5px;
+}
+
+/* --- 콘텐츠 영역 내비게이션 버튼 (신규) --- */
+.content-nav {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.content-nav .nav-btn {
+  background-color: white;
+  border: 1px solid #ff7f50; /* 주황색 테두리 */
+  color: #ff7f50; /* 주황색 글씨 */
+  border-radius: 20px;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.content-nav .nav-btn.active {
+  background-color: #ff7f50; /* 활성화 (주황색 채우기) */
+  color: white;
+}
+
+/* --- '질문 작성하기' 어두운 버전 (신규) --- */
+.post-create-box.dark {
+  background-color: #4a4a4a; /* 어두운 회색 */
+  color: white;
+}
+
+.post-create-box.dark .plus-icon {
+  color: white;
+}
+
+/* --- Q&A 게시판 스타일 (신규) --- */
+.qa-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.qa-item {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  border: 1px solid #ddd;
+}
+
+/* Q&A - 질문 영역 */
+.post-question {
+  padding: 20px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+/* Q&A - 답글 영역 */
+.post-replies {
+  padding: 15px 20px;
+  background-color: white; /* 이전과 달리 흰색 배경 */
+}
+
+.reply-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  color: #555;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.options-btn {
+  background: none;
+  border: none;
+  font-size: 18px;
+  font-weight: 700;
+  color: #999;
+  cursor: pointer;
+}
+
+.reply-item {
+  margin-bottom: 15px;
+}
+
+.reply-author {
+  font-size: 14px;
+  font-weight: 700;
+  color: #333;
+  margin-right: 8px;
+}
+
+.reply-content {
+  font-size: 14px;
+  color: #555;
+  margin: 5px 0 0 0;
+}
+
+/* Q&A - 답글 입력창 (선 스타일) */
+.reply-input-line {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #ddd; /* 상자 대신 밑줄 */
+  padding: 8px 0;
+}
+
+.reply-input-line input {
+  flex-grow: 1;
+  border: none;
+  background-color: transparent;
+  padding: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+.reply-input-line .send-btn {
+  background: none;
+  border: none;
+  font-size: 18px;
+  color: #ff7f50; /* 주황색 아이콘 */
+  cursor: pointer;
+  padding: 5px;
+}
+/* ↓↓↓ 이 코드를 기존 main_style.css 파일 맨 아래에 추가하세요 ↓↓↓
+*/
+
+/* --- '친구 찾기' 페이지 스타일 --- */
+
+/* 키워드 필터 영역 */
+.keyword-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  align-items: center;
+}
+
+.keyword-btn {
+  background-color: #f0f0f0;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  color: #777;
+}
+
+.keyword-btn.active {
+  background-color: #777; /* 활성화 (어두운 회색) */
+  color: white;
+  border-color: #777;
+}
+
+.search-friends-btn {
+  background-color: #ff7f50;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 20px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-left: auto; /* 오른쪽으로 밀기 */
+}
+
+/* 친구 찾기 결과 */
+.results-title {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.friend-result-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.friend-item {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  border: 1px solid #ddd;
+}
+
+.friend-info {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.friend-name {
+  font-size: 18px;
+  font-weight: 700;
+  margin-right: 10px;
+}
+
+/* 프로필 카드의 키워드보다 작은 버전 */
+.keyword.small {
+  font-size: 12px;
+  padding: 4px 10px;
+  background-color: #f0f0f0;
+  color: #777;
+}
+
+.keyword.small.active {
+  background-color: #ffb4a2; /* 활성화된 태그 (주황색) */
+  color: white;
+}
+
+.friend-post {
+  font-size: 14px;
+  color: #333;
+  margin: 10px 0 20px 0;
+}
+
+.friend-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.like-btn {
+  background: none;
+  border: none;
+  font-size: 14px;
+  color: #ff7f50; /* 주황색 */
+  font-weight: 700;
+  cursor: pointer;
+}
+.like-btn i {
+  margin-right: 5px;
+}
+
+/* 글 쓰기 플로팅 버튼 */
+.write-post-btn {
+  position: fixed; /* 화면에 고정 */
+  bottom: 30px;
+  right: 50px; /* 위치 조정 */
+  background-color: #ff7f50;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
